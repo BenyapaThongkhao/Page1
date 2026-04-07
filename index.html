@@ -42,6 +42,9 @@
 
     <div id="mycontent"></div>
 
+    <a id="thislink" href="https://google.com" target="_blank">google</a>
+
+
 
     <script>
         console.log('Hello');
@@ -70,6 +73,7 @@
 
         function submitData(){
             console.log('ส่งข้อมูลเเล้ว');
+            btn.setAttribute('disabled', 'true')
         };
 
         function overItem(){
@@ -111,6 +115,10 @@
         let contentDOM = document.getElementById('NewContent');
         contentDOM.innerHTML = contentHTML;
         }
+
+        let thislinkDOM = document.getElementById('thislink');
+        console.log(thislinkDOM.getAttribute('href'));
+        thislinkDOM.setAttribute('href', 'https://youtube.com');
 
     </script>
 </body>
